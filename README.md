@@ -319,7 +319,6 @@ Future Buildathons would benefit from:
 ---
 
 ## Recognition
-## Recognition
 
 ### CDC–Microsoft Build-a-thon Participant
 
@@ -342,7 +341,9 @@ During the Build-a-thon, cross-functional CDC teams collaborated with Microsoft 
 - Public Health
 
 [View the Build-a-thon badge announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531343291225788417/)
+### Earned badge
 
+![CDC–Microsoft Build-a-thon Participant Badge](microsoft-buildathon-badge.png)
 ## Responsible Use
 
 - Treat generated narratives as decision-support content.
