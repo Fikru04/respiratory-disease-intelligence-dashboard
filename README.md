@@ -246,25 +246,7 @@ AI Intelligence Layer
 Leadership Dashboard
 ```
 
-## Repository Structure
 
-```text
-respiratory-disease-intelligence-dashboard/
-│
-├── README.md
-│
-├── dashboard/
-│   └── respiratory_disease_intelligence_dashboard_v6_1.html
-│
-├── docs/
-│   ├── dashboard-home.png
-│   ├── pathogen-view.png
-│   ├── architecture-diagram.png
-│   └── buildathon-summary.pdf
-│
-└── assets/
-    └── microsoft-buildathon-badge.png
-```
 
 ---
 
@@ -340,7 +322,6 @@ During the Build-a-thon, cross-functional CDC teams collaborated with Microsoft 
 - Microsoft Azure
 - Public Health
 
-[View the Build-a-thon badge announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531343291225788417/)
 ### Earned badge
 
 ![CDC–Microsoft Build-a-thon Participant Badge](./badge.png)
