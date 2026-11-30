@@ -343,7 +343,7 @@ During the Build-a-thon, cross-functional CDC teams collaborated with Microsoft 
 [View the Build-a-thon badge announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531343291225788417/)
 ### Earned badge
 
-![CDC–Microsoft Build-a-thon Participant Badge](microsoft-buildathon-badge.png)
+![CDC–Microsoft Build-a-thon Participant Badge](./badge.png)
 ## Responsible Use
 
 - Treat generated narratives as decision-support content.
