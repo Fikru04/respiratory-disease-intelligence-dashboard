@@ -319,13 +319,29 @@ Future Buildathons would benefit from:
 ---
 
 ## Recognition
+## Recognition
 
-- Microsoft–CDC Buildathon Participant
-- Microsoft Buildathon Badge Recipient *(pending issuance)*
+### CDC–Microsoft Build-a-thon Participant
 
-Add the official badge image here when available.
+I participated in the three-day, in-person **CDC–Microsoft Build-a-thon**, issued by Microsoft’s Public Sector Center for Digital Skills, held November 16–18, 2026, in Atlanta, Georgia.
 
----
+During the Build-a-thon, cross-functional CDC teams collaborated with Microsoft experts to:
+
+- Identify and scope high-value public-health use cases
+- Design and prototype an agentic AI solution
+- Apply Microsoft Azure, Copilot Studio, Power Apps, and GitHub Copilot
+- Use expert coaching and technical guidance
+- Develop practical AI-assisted public-health workflows
+- Demonstrate collaboration, problem-solving, and iterative development
+
+### Skills
+
+- AI Agents
+- Artificial Intelligence
+- Microsoft Azure
+- Public Health
+
+[View the Build-a-thon badge announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531343291225788417/)
 
 ## Responsible Use
 
